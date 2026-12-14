@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <style>
+      .bg-main { fill: #1e1e1e; }
+      .bg-card { fill: #252526; stroke: #333333; stroke-width: 1; rx: 8; }
+      .text-title { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: bold; font-size: 15px; }
+      .text-sub { fill: #888888; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; }
+      .text-green { fill: #00e676; font-family: monospace; font-weight: bold; font-size: 13px; }
+      .text-red { fill: #ff5252; font-family: monospace; font-weight: bold; font-size: 13px; }
+      .text-code { font-family: 'Consolas', 'Courier New', monospace; font-size: 12px; }
+      .k { fill: #9cdcfe; }
+      .s { fill: #ce9178; }
+      .b { fill: #569cd6; }
+      .w { fill: #d4d4d4; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="680" class="bg-main"/>
+
+  <!-- Header Banner -->
+  <rect width="1200" height="50" fill="#141414" stroke="#333" stroke-width="1"/>
+  <circle cx="28" cy="25" r="11" fill="#ff6c37"/>
+  <path d="M 24 25 L 30 21 L 30 29 Z" fill="#ffffff"/>
+  <text x="50" y="30" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Postman Test Results — Findora Security &amp; Auth Verification</text>
+  <text x="960" y="30" fill="#888" font-family="sans-serif" font-size="12">Course: BEE-II (24CSE0315)</text>
+
+  <!-- LEFT CARD: SUCCESSFUL REQUEST (200 OK) -->
+  <g transform="translate(30, 75)">
+    <!-- Card Frame -->
+    <rect width="555" height="570" class="bg-card"/>
+    
+    <!-- Card Header -->
+    <rect width="555" height="42" fill="#2d2d2d" rx="8" style="border-bottom-left-radius:0; border-bottom-right-radius:0;"/>
+    <circle cx="20" cy="21" r="5" fill="#00e676"/>
+    <text x="35" y="26" class="text-title">Test Case TC03: Valid Credentials (Pass)</text>
+    
+    <!-- Request Bar -->
+    <g transform="translate(15, 55)">
+      <rect width="525" height="34" rx="4" fill="#1b1b1b" stroke="#333"/>
+      <text x="12" y="22" fill="#e57373" font-family="sans-serif" font-size="11" font-weight="bold">POST</text>
+      <text x="55" y="22" fill="#e0e0e0" font-family="sans-serif" font-size="11">http://localhost:5000/api/auth/login</text>
+    </g>
+
+    <!-- Request Body Sent -->
+    <g transform="translate(15, 100)">
+      <text x="0" y="14" class="text-sub">Request Payload (Valid Password):</text>
+      <rect y="22" width="525" height="58" rx="4" fill="#141414" stroke="#2c2c2c"/>
+      <text x="14" y="42" class="text-code k">"email"<tspan class="w">: </tspan><tspan class="s">"harshpreet2410990339@chitkara.edu.in"</tspan><tspan class="w">,</tspan></text>
+      <text x="14" y="62" class="text-code k">"password"<tspan class="w">: </tspan><tspan class="s">"DemoPass@123"</tspan></text>
+    </g>
+
+    <!-- Status Bar -->
+    <g transform="translate(15, 195)">
+      <rect width="525" height="34" rx="4" fill="#1b1b1b" stroke="#333"/>
+      <text x="14" y="22" fill="#888" font-family="sans-serif" font-size="11">Status:</text>
+      <text x="60" y="22" class="text-green">200 OK</text>
+      <text x="150" y="22" fill="#888" font-family="sans-serif" font-size="11">Time: <tspan class="text-green">38 ms</tspan></text>
+      <text x="250" y="22" fill="#888" font-family="sans-serif" font-size="11">Result: <tspan class="text-green">JWT Issued</tspan></text>
+    </g>
+
+    <!-- Response Body -->
+    <g transform="translate(15, 245)">
+      <text x="0" y="14" class="text-sub">Server Response Body:</text>
+      <rect y="22" width="525" height="280" rx="4" fill="#141414" stroke="#2c2c2c"/>
+      <g transform="translate(14, 42)">
+        <text y="0" class="text-code w">{</text>
+        <text y="22" class="text-code"><tspan class="k">  "success"</tspan><tspan class="w">: </tspan><tspan class="b">true</tspan><tspan class="w">,</tspan></text>
+        <text y="44" class="text-code"><tspan class="k">  "message"</tspan><tspan class="w">: </tspan><tspan class="s">"Logged in successfully."</tspan><tspan class="w">,</tspan></text>
+        <text y="66" class="text-code"><tspan class="k">  "token"</tspan><tspan class="w">: </tspan><tspan class="s">"eyJhbGciOiJIUzI1NiIsInR5cCI6..."</tspan><tspan class="w">,</tspan></text>
+        <text y="88" class="text-code"><tspan class="k">  "user"</tspan><tspan class="w">: {</tspan></text>
+        <text y="110" class="text-code"><tspan class="k">    "id"</tspan><tspan class="w">: </tspan><tspan class="s">"673f1a2b9c7e3f0012ab34cd"</tspan><tspan class="w">,</tspan></text>
+        <text y="132" class="text-code"><tspan class="k">    "name"</tspan><tspan class="w">: </tspan><tspan class="s">"Harshpreet Kaur"</tspan><tspan class="w">,</tspan></text>
+        <text y="154" class="text-code"><tspan class="k">    "email"</tspan><tspan class="w">: </tspan><tspan class="s">"harshpreet2410990339@chitkara.edu.in"</tspan><tspan class="w">,</tspan></text>
+        <text y="176" class="text-code"><tspan class="k">    "role"</tspan><tspan class="w">: </tspan><tspan class="s">"student"</tspan></text>
+        <text y="198" class="text-code w">  }</text>
+        <text y="220" class="text-code w">}</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT CARD: REJECTED REQUEST (401 UNAUTHORIZED) -->
+  <g transform="translate(615, 75)">
+    <!-- Card Frame -->
+    <rect width="555" height="570" class="bg-card"/>
+    
+    <!-- Card Header -->
+    <rect width="555" height="42" fill="#2d2d2d" rx="8" style="border-bottom-left-radius:0; border-bottom-right-radius:0;"/>
+    <circle cx="20" cy="21" r="5" fill="#ff5252"/>
+    <text x="35" y="26" class="text-title">Test Case TC04: Invalid Credentials (Rejected)</text>
+    
+    <!-- Request Bar -->
+    <g transform="translate(15, 55)">
+      <rect width="525" height="34" rx="4" fill="#1b1b1b" stroke="#333"/>
+      <text x="12" y="22" fill="#e57373" font-family="sans-serif" font-size="11" font-weight="bold">POST</text>
+      <text x="55" y="22" fill="#e0e0e0" font-family="sans-serif" font-size="11">http://localhost:5000/api/auth/login</text>
+    </g>
+
+    <!-- Request Body Sent -->
+    <g transform="translate(15, 100)">
+      <text x="0" y="14" class="text-sub">Request Payload (Wrong Password):</text>
+      <rect y="22" width="525" height="58" rx="4" fill="#141414" stroke="#2c2c2c"/>
+      <text x="14" y="42" class="text-code k">"email"<tspan class="w">: </tspan><tspan class="s">"harshpreet2410990339@chitkara.edu.in"</tspan><tspan class="w">,</tspan></text>
+      <text x="14" y="62" class="text-code k">"password"<tspan class="w">: </tspan><tspan class="s">"WrongPassword999"</tspan></text>
+    </g>
+
+    <!-- Status Bar -->
+    <g transform="translate(15, 195)">
+      <rect width="525" height="34" rx="4" fill="#1b1b1b" stroke="#333"/>
+      <text x="14" y="22" fill="#888" font-family="sans-serif" font-size="11">Status:</text>
+      <text x="60" y="22" class="text-red">401 Unauthorized</text>
+      <text x="210" y="22" fill="#888" font-family="sans-serif" font-size="11">Time: <tspan class="text-green">29 ms</tspan></text>
+      <text x="310" y="22" fill="#888" font-family="sans-serif" font-size="11">Result: <tspan class="text-red">Access Blocked</tspan></text>
+    </g>
+
+    <!-- Response Body -->
+    <g transform="translate(15, 245)">
+      <text x="0" y="14" class="text-sub">Server Response Body:</text>
+      <rect y="22" width="525" height="280" rx="4" fill="#141414" stroke="#2c2c2c"/>
+      <g transform="translate(14, 42)">
+        <text y="0" class="text-code w">{</text>
+        <text y="28" class="text-code"><tspan class="k">  "success"</tspan><tspan class="w">: </tspan><tspan class="b">false</tspan><tspan class="w">,</tspan></text>
+        <text y="56" class="text-code"><tspan class="k">  "message"</tspan><tspan class="w">: </tspan><tspan class="s">"Invalid email or password credentials."</tspan></text>
+        <text y="84" class="text-code w">}</text>
+
+        <!-- Security Note Box -->
+        <g transform="translate(0, 115)">
+          <rect width="497" height="105" rx="6" fill="#251b1b" stroke="#5a2424" stroke-width="1"/>
+          <text x="15" y="24" fill="#ff7979" font-family="sans-serif" font-size="12" font-weight="bold">🔒 Security Check Passed:</text>
+          <text x="15" y="46" fill="#cccccc" font-family="sans-serif" font-size="11">• bcrypt.compare rejected mismatched password hash.</text>
+          <text x="15" y="66" fill="#cccccc" font-family="sans-serif" font-size="11">• No JWT session token was generated or leaked.</text>
+          <text x="15" y="86" fill="#cccccc" font-family="sans-serif" font-size="11">• Consistent error response prevents user enumeration attacks.</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

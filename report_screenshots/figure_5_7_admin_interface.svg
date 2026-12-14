@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860">
+  <defs>
+    <style>
+      .bg-page { fill: #f8fafc; }
+      .nav-bg { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: 'Consolas', 'Courier New', monospace; }
+      .dark { fill: #0f172a; }
+      .slate { fill: #475569; }
+      .muted { fill: #94a3b8; }
+      .red { fill: #dc2626; }
+    </style>
+  </defs>
+
+  <!-- Page Background -->
+  <rect width="1280" height="860" class="bg-page"/>
+
+  <!-- Top Navbar (Matches Figures 5.1 - 5.6) -->
+  <rect width="1280" height="64" class="nav-bg"/>
+  <!-- Brand -->
+  <g transform="translate(80, 14)">
+    <rect width="36" height="36" rx="10" fill="#e11d48"/>
+    <path d="M 18 10 C 13.6 10 10 13.6 10 18 C 10 23.8 18 30 18 30 C 18 30 26 23.8 26 18 C 26 13.6 22.4 10 18 10 Z M 18 20.5 C 16.6 20.5 15.5 19.4 15.5 18 C 15.5 16.6 16.6 15.5 18 15.5 C 19.4 15.5 20.5 16.6 20.5 18 C 20.5 19.4 19.4 20.5 18 20.5 Z" fill="#ffffff"/>
+    <text x="46" y="16" class="font dark" font-size="16" font-weight="800">Findora</text>
+    <rect x="112" y="3" width="52" height="16" rx="8" fill="#fee2e2"/>
+    <text x="119" y="14" class="font" fill="#b91c1c" font-size="9" font-weight="800">CAMPUS</text>
+    <text x="46" y="32" class="font muted" font-size="10.5" font-weight="500">Chitkara University Lost &amp; Found</text>
+  </g>
+
+  <!-- Nav Links -->
+  <g transform="translate(380, 18)" class="font" font-size="12.5" font-weight="600">
+    <text x="0" y="18" class="slate">Browse Listings</text>
+    <rect x="112" y="0" width="110" height="32" rx="8" fill="#dc2626"/>
+    <text x="128" y="20" fill="#ffffff" font-weight="700">+ Report Item</text>
+    <text x="238" y="18" class="slate">My Activity</text>
+    <rect x="322" y="0" width="96" height="32" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="336" y="20" fill="#b45309">Moderation</text>
+    <rect x="430" y="0" width="76" height="32" rx="8" fill="#faf5ff" stroke="#d8b4fe"/>
+    <text x="448" y="20" fill="#7e22ce" font-weight="700">Admin</text>
+  </g>
+
+  <!-- User Profile Pill -->
+  <g transform="translate(1015, 13)">
+    <rect width="185" height="38" rx="19" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="19" cy="19" r="13" fill="#1e293b"/>
+    <text x="14.5" y="23" class="font" fill="#ffffff" font-size="12" font-weight="700">C</text>
+    <text x="40" y="17" class="font dark" font-size="11.5" font-weight="700">Campus Administrator</text>
+    <text x="40" y="30" class="font muted" font-size="10">admin</text>
+  </g>
+
+  <!-- Main Container -->
+  <g transform="translate(95, 92)">
+    <!-- Purple Badge & Title -->
+    <rect width="205" height="24" rx="12" fill="#f3e8ff"/>
+    <text x="16" y="16" class="font" fill="#6b21a8" font-size="10.5" font-weight="800">⚙ CAMPUS SECURITY &amp; CONTROL</text>
+
+    <text x="0" y="56" class="font dark" font-size="27" font-weight="900">System Administration Console</text>
+    <text x="0" y="76" class="font slate" font-size="12.5">Manage platform roles, audit trails, and campus-wide lost &amp; found activities.</text>
+
+    <!-- 4 Metric Cards -->
+    <g transform="translate(0, 96)">
+      <rect x="0" y="0" width="258" height="76" rx="14" class="card"/>
+      <text x="20" y="26" class="font muted" font-size="11" font-weight="800">TOTAL USERS</text>
+      <text x="20" y="56" class="font dark" font-size="24" font-weight="900">6</text>
+
+      <rect x="277" y="0" width="258" height="76" rx="14" class="card"/>
+      <text x="297" y="26" class="font muted" font-size="11" font-weight="800">ITEMS REPORTED</text>
+      <text x="297" y="56" class="font dark" font-size="24" font-weight="900">6</text>
+
+      <rect x="554" y="0" width="258" height="76" rx="14" class="card"/>
+      <text x="574" y="26" class="font muted" font-size="11" font-weight="800">TOTAL CLAIMS</text>
+      <text x="574" y="56" class="font dark" font-size="24" font-weight="900">1</text>
+
+      <rect x="831" y="0" width="259" height="76" rx="14" class="card"/>
+      <text x="851" y="26" class="font muted" font-size="11" font-weight="800">AUDIT RECORDS</text>
+      <text x="851" y="56" class="font dark" font-size="24" font-weight="900">4</text>
+    </g>
+
+    <!-- Section 1: User Role Management -->
+    <g transform="translate(0, 194)">
+      <!-- Tabs Bar -->
+      <line x1="0" y1="30" x2="1090" y2="30" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="4" y="18" class="font" fill="#9333ea" font-size="13" font-weight="800">👥 User Role Management</text>
+      <line x1="0" y1="30" x2="175" y2="30" stroke="#9333ea" stroke-width="2.5"/>
+      <text x="205" y="18" class="font slate" font-size="13" font-weight="700">📈 System Audit Trail</text>
+
+      <!-- Users Card -->
+      <rect x="0" y="44" width="1090" height="275" rx="20" class="card"/>
+      <!-- Search Bar -->
+      <rect x="20" y="60" width="320" height="34" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="36" y="81" class="font muted" font-size="11.5">🔍 Search user name, email, or Roll No...</text>
+
+      <!-- Table Header -->
+      <rect x="20" y="106" width="1050" height="34" fill="#f8fafc"/>
+      <line x1="20" y1="140" x2="1070" y2="140" stroke="#f1f5f9" stroke-width="1"/>
+      <g class="font" fill="#64748b" font-size="11.5" font-weight="700">
+        <text x="36" y="127">Name</text>
+        <text x="280" y="127">Email</text>
+        <text x="580" y="127">Student ID / Roll No</text>
+        <text x="770" y="127">Current Role</text>
+        <text x="920" y="127">Change Role</text>
+      </g>
+
+      <!-- Row 1: Admin -->
+      <g transform="translate(0, 140)" class="font" font-size="12">
+        <text x="36" y="26" class="dark" font-weight="700">Campus Administrator</text>
+        <text x="280" y="26" class="slate">admin@chitkara.edu.in</text>
+        <text x="580" y="26" class="mono muted">EMP-ADM-001</text>
+        <rect x="770" y="12" width="54" height="20" rx="10" fill="#f3e8ff"/>
+        <text x="781" y="25" fill="#6b21a8" font-size="10.5" font-weight="700">admin</text>
+        <rect x="920" y="9" width="120" height="24" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="930" y="25" class="dark" font-size="11" font-weight="600">Administrator  ▾</text>
+        <line x1="20" y1="42" x2="1070" y2="42" stroke="#f1f5f9"/>
+      </g>
+
+      <!-- Row 2: Moderator -->
+      <g transform="translate(0, 182)" class="font" font-size="12">
+        <text x="36" y="26" class="dark" font-weight="700">Campus Moderator</text>
+        <text x="280" y="26" class="slate">moderator@chitkara.edu.in</text>
+        <text x="580" y="26" class="mono muted">EMP-MOD-002</text>
+        <rect x="770" y="12" width="76" height="20" rx="10" fill="#fef3c7"/>
+        <text x="780" y="25" fill="#92400e" font-size="10.5" font-weight="700">moderator</text>
+        <rect x="920" y="9" width="120" height="24" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="930" y="25" class="dark" font-size="11" font-weight="600">Moderator      ▾</text>
+        <line x1="20" y1="42" x2="1070" y2="42" stroke="#f1f5f9"/>
+      </g>
+
+      <!-- Row 3: Harshpreet Kaur -->
+      <g transform="translate(0, 224)" class="font" font-size="12">
+        <text x="36" y="26" class="dark" font-weight="700">Harshpreet Kaur</text>
+        <text x="280" y="26" class="slate">harshpreet2410990339@chitkara.edu.in</text>
+        <text x="580" y="26" class="mono muted">2410990339</text>
+        <rect x="770" y="12" width="58" height="20" rx="10" fill="#f1f5f9"/>
+        <text x="780" y="25" fill="#334155" font-size="10.5" font-weight="700">student</text>
+        <rect x="920" y="9" width="120" height="24" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="930" y="25" class="dark" font-size="11" font-weight="600">Student        ▾</text>
+        <line x1="20" y1="42" x2="1070" y2="42" stroke="#f1f5f9"/>
+      </g>
+
+      <!-- Row 4: Harekam Kaur -->
+      <g transform="translate(0, 266)" class="font" font-size="12">
+        <text x="36" y="26" class="dark" font-weight="700">Harekam Kaur</text>
+        <text x="280" y="26" class="slate">harekam2410990324@chitkara.edu.in</text>
+        <text x="580" y="26" class="mono muted">2410990324</text>
+        <rect x="770" y="12" width="58" height="20" rx="10" fill="#f1f5f9"/>
+        <text x="780" y="25" fill="#334155" font-size="10.5" font-weight="700">student</text>
+        <rect x="920" y="9" width="120" height="24" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="930" y="25" class="dark" font-size="11" font-weight="600">Student        ▾</text>
+      </g>
+    </g>
+
+    <!-- Section 2: System Audit Trail Preview -->
+    <g transform="translate(0, 532)">
+      <rect width="1090" height="215" rx="20" class="card"/>
+      <text x="24" y="30" class="font dark" font-size="14" font-weight="800">System Audit Trail (Recent Platform Records)</text>
+
+      <!-- Audit Table Header -->
+      <rect x="20" y="44" width="1050" height="32" fill="#f8fafc"/>
+      <line x1="20" y1="76" x2="1070" y2="76" stroke="#f1f5f9"/>
+      <g class="font" fill="#64748b" font-size="11.5" font-weight="700">
+        <text x="36" y="64">Timestamp</text>
+        <text x="230" y="64">Action</text>
+        <text x="430" y="64">Actor</text>
+        <text x="610" y="64">Target Type</text>
+        <text x="730" y="64">Details</text>
+      </g>
+
+      <!-- Log 1 -->
+      <g transform="translate(0, 76)" class="font" font-size="11.5">
+        <text x="36" y="25" class="muted">11/24/2026, 2:15:10 PM</text>
+        <text x="230" y="25" class="mono dark" font-weight="700">ITEM_CREATED</text>
+        <text x="430" y="25" class="slate">Harshpreet Kaur</text>
+        <text x="610" y="25" class="slate">Item</text>
+        <text x="730" y="25" class="mono muted">{"title":"black stationery kit","type":"lost"}</text>
+        <line x1="20" y1="40" x2="1070" y2="40" stroke="#f1f5f9"/>
+      </g>
+
+      <!-- Log 2 -->
+      <g transform="translate(0, 116)" class="font" font-size="11.5">
+        <text x="36" y="25" class="muted">11/21/2026, 11:54:12 PM</text>
+        <text x="230" y="25" class="mono dark" font-weight="700">CLAIM_SUBMITTED</text>
+        <text x="430" y="25" class="slate">Rushil Latawa</text>
+        <text x="610" y="25" class="slate">Claim</text>
+        <text x="730" y="25" class="mono muted">{"itemTitle":"Casio Scientific Calculator fx-991EX"}</text>
+        <line x1="20" y1="40" x2="1070" y2="40" stroke="#f1f5f9"/>
+      </g>
+
+      <!-- Log 3 -->
+      <g transform="translate(0, 156)" class="font" font-size="11.5">
+        <text x="36" y="25" class="muted">11/21/2026, 11:54:10 PM</text>
+        <text x="230" y="25" class="mono dark" font-weight="700">SYSTEM_SEEDED</text>
+        <text x="430" y="25" class="slate">Campus Administrator</text>
+        <text x="610" y="25" class="slate">System</text>
+        <text x="730" y="25" class="mono muted">{"usersCount":6,"itemsCount":5}</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Findora — Postman Screenshots for Project Report</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+      padding: 30px;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    p {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 40px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      background: #dc2626;
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+    .btn {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #1d4ed8;
+    }
+    img, svg {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      display: block;
+    }
+    .instructions {
+      background: #1e293b;
+      border-left: 4px solid #38bdf8;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📸 Findora — Postman Screenshots for Project Report</h1>
+    <p>High-resolution diagrams ready to insert into your BEE-II project report.</p>
+
+    <div class="instructions">
+      <strong>📌 How to insert into your Word Report:</strong><br>
+      • <strong>Option A (Direct Drag &amp; Drop):</strong> Microsoft Word supports SVG vector images natively. You can drag and drop the <code>.svg</code> files directly into your Word report!<br>
+      • <strong>Option B (Download as PNG):</strong> Click the blue <strong>"Download as PNG"</strong> button on each card below to save standard PNG images directly to your Downloads folder!
+    </div>
+
+    <!-- Figure 5.8 Card -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span class="badge">FIGURE 5.8</span>
+          <span class="card-title" style="margin-left: 10px;">API Testing in Postman (Collection &amp; 200 OK Response)</span>
+        </div>
+        <button class="btn" onclick="downloadAsPNG('fig58', 'Figure_5_8_Postman_API_Testing.png')">
+          📥 Download as PNG
+        </button>
+      </div>
+      <img id="fig58" src="figure_5_8_postman_api_testing.svg" alt="Figure 5.8: Postman Collection and API Testing">
+    </div>
+
+    <!-- Figure 7.1 Card -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span class="badge">FIGURE 7.1</span>
+          <span class="card-title" style="margin-left: 10px;">Postman Test Results (Successful TC03 vs Rejected TC04)</span>
+        </div>
+        <button class="btn" onclick="downloadAsPNG('fig71', 'Figure_7_1_Postman_Test_Results.png')">
+          📥 Download as PNG
+        </button>
+      </div>
+      <img id="fig71" src="figure_7_1_postman_test_results.svg" alt="Figure 7.1: Postman Test Results">
+    </div>
+  </div>
+
+  <script>
+    function downloadAsPNG(imgId, filename) {
+      const img = document.getElementById(imgId);
+      const canvas = document.createElement('canvas');
+      canvas.width = 1200 * 2; // 2x resolution for high DPI
+      canvas.height = (img.naturalHeight / img.naturalWidth) * canvas.width;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      
+      const a = document.createElement('a');
+      a.download = filename;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+    }
+  </script>
+</body>
+</html>

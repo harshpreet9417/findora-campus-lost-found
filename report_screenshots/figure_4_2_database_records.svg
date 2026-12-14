@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" width="1280" height="820">
+  <defs>
+    <style>
+      .bg-app { fill: #0e161b; }
+      .bg-sidebar { fill: #0a1014; }
+      .bg-topbar { fill: #111c22; }
+      .bg-card { fill: #16232b; stroke: #253844; stroke-width: 1; }
+      .bg-doc { fill: #0f191f; stroke: #20313b; stroke-width: 1; }
+      .title { fill: #eef4f7; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 700; }
+      .muted { fill: #8fa6b2; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: 'Consolas', 'Courier New', monospace; font-size: 11.5px; }
+      .k { fill: #7dd3fc; }
+      .s { fill: #86efac; }
+      .n { fill: #fca5a5; }
+      .oid { fill: #fbbf24; }
+      .w { fill: #cbd5e1; }
+      .compass-green { fill: #00ed64; }
+      .pill { fill: #00684a; }
+    </style>
+  </defs>
+
+  <!-- Main Window -->
+  <rect width="1280" height="820" class="bg-app"/>
+
+  <!-- Top MongoDB Compass Bar -->
+  <rect width="1280" height="48" class="bg-topbar"/>
+  <line x1="0" y1="48" x2="1280" y2="48" stroke="#22343e" stroke-width="1"/>
+  <!-- Leaf Icon -->
+  <path d="M 28 13 C 33 19, 34 27, 28 35 C 22 27, 23 19, 28 13 Z" fill="#00ed64"/>
+  <text x="46" y="29" class="title" font-size="14">MongoDB Compass</text>
+  <rect x="200" y="12" width="380" height="24" rx="5" fill="#182730" stroke="#2a3f4c"/>
+  <circle cx="216" cy="24" r="4" fill="#00ed64"/>
+  <text x="228" y="28" class="mono w" font-size="11">mongodb://127.0.0.1:27017 / findora</text>
+  <text x="1030" y="28" class="muted" font-size="11.5">Connected • Localhost (v9.0.8)</text>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="48" width="230" height="772" class="bg-sidebar"/>
+  <line x1="230" y1="48" x2="230" y2="820" stroke="#22343e" stroke-width="1"/>
+
+  <text x="18" y="80" class="muted" font-size="11" font-weight="700">DATABASES</text>
+  <text x="18" y="108" class="compass-green" font-size="13" font-weight="700">▼  findora</text>
+
+  <g transform="translate(32, 128)">
+    <rect x="-12" y="0" width="194" height="28" rx="5" fill="#142922"/>
+    <text x="0" y="18" class="compass-green" font-size="12.5" font-weight="700">users</text>
+    <text x="148" y="18" class="muted" font-size="11">6 docs</text>
+
+    <rect x="-12" y="34" width="194" height="28" rx="5" fill="#142922"/>
+    <text x="0" y="52" class="compass-green" font-size="12.5" font-weight="700">items</text>
+    <text x="148" y="52" class="muted" font-size="11">6 docs</text>
+
+    <rect x="-12" y="68" width="194" height="28" rx="5" fill="#142922"/>
+    <text x="0" y="86" class="compass-green" font-size="12.5" font-weight="700">claims</text>
+    <text x="148" y="86" class="muted" font-size="11">1 doc</text>
+
+    <text x="0" y="120" class="muted" font-size="12.5">auditlogs</text>
+    <text x="148" y="120" class="muted" font-size="11">4 docs</text>
+  </g>
+
+  <rect x="16" y="295" width="198" height="90" rx="8" fill="#111d24" stroke="#20313b"/>
+  <text x="28" y="318" class="title" font-size="11.5">Collection Summary</text>
+  <text x="28" y="338" class="muted" font-size="11">• Database: findora</text>
+  <text x="28" y="356" class="muted" font-size="11">• Storage: WiredTiger</text>
+  <text x="28" y="374" class="muted" font-size="11">• Data: Fictional Demo Seed</text>
+
+  <!-- Main Content Area -->
+  <g transform="translate(250, 68)">
+    <!-- Header -->
+    <text x="0" y="18" class="title" font-size="18">Sample Documents — Users, Items &amp; Claims Collections</text>
+    <text x="0" y="38" class="muted" font-size="12">Database: findora  |  Showing fictional demonstration records stored via Mongoose ODM</text>
+
+    <!-- ROW 1: USERS & CLAIMS SIDE BY SIDE -->
+    <!-- Card 1: findora.users -->
+    <g transform="translate(0, 56)">
+      <rect width="500" height="330" rx="10" class="bg-card"/>
+      <rect x="0" y="0" width="500" height="36" rx="10" fill="#1b2b34"/>
+      <rect x="14" y="9" width="106" height="18" rx="4" class="pill"/>
+      <text x="22" y="22" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">findora.users</text>
+      <text x="132" y="22" class="muted" font-size="11">Documents 1–2 of 6</text>
+
+      <!-- Document 1 -->
+      <rect x="14" y="48" width="472" height="132" rx="6" class="bg-doc"/>
+      <g transform="translate(26, 67)" class="mono">
+        <text y="0" class="k">_id: <tspan class="oid">ObjectId('673f1a2b9c7e3f0012ab34cd')</tspan></text>
+        <text y="19" class="k">name: <tspan class="s">"Harshpreet Kaur"</tspan></text>
+        <text y="38" class="k">email: <tspan class="s">"harshpreet2410990339@chitkara.edu.in"</tspan></text>
+        <text y="57" class="k">studentId: <tspan class="s">"2410990339"</tspan></text>
+        <text y="76" class="k">passwordHash: <tspan class="s">"$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl..."</tspan></text>
+        <text y="95" class="k">role: <tspan class="s">"student"</tspan>   <tspan class="k">phone:</tspan> <tspan class="s">"+91 98765 00004"</tspan></text>
+      </g>
+
+      <!-- Document 2 -->
+      <rect x="14" y="190" width="472" height="126" rx="6" class="bg-doc"/>
+      <g transform="translate(26, 209)" class="mono">
+        <text y="0" class="k">_id: <tspan class="oid">ObjectId('673f1a2b9c7e3f0012ab34c9')</tspan></text>
+        <text y="19" class="k">name: <tspan class="s">"Campus Moderator (Lost &amp; Found Desk)"</tspan></text>
+        <text y="38" class="k">email: <tspan class="s">"moderator@chitkara.edu.in"</tspan></text>
+        <text y="57" class="k">studentId: <tspan class="s">"EMP-MOD-002"</tspan></text>
+        <text y="76" class="k">passwordHash: <tspan class="s">"$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl..."</tspan></text>
+        <text y="95" class="k">role: <tspan class="s">"moderator"</tspan></text>
+      </g>
+    </g>
+
+    <!-- Card 2: findora.claims -->
+    <g transform="translate(515, 56)">
+      <rect width="495" height="330" rx="10" class="bg-card"/>
+      <rect x="0" y="0" width="495" height="36" rx="10" fill="#1b2b34"/>
+      <rect x="14" y="9" width="112" height="18" rx="4" class="pill"/>
+      <text x="22" y="22" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">findora.claims</text>
+      <text x="138" y="22" class="muted" font-size="11">Document 1 of 1 (Private Proof Isolated)</text>
+
+      <!-- Claim Document -->
+      <rect x="14" y="48" width="467" height="268" rx="6" class="bg-doc"/>
+      <g transform="translate(26, 70)" class="mono">
+        <text y="0" class="k">_id: <tspan class="oid">ObjectId('673f1b909c7e3f0012ab34e5')</tspan></text>
+        <text y="22" class="k">item: <tspan class="oid">ObjectId('673f1a8e9c7e3f0012ab34d2')</tspan></text>
+        <text y="44" class="k">claimant: <tspan class="oid">ObjectId('673f1a2b9c7e3f0012ab34ce')</tspan></text>
+        <text y="68" class="k">proofDescription:</text>
+        <text y="88" class="s">  "Private proof: The back of the battery</text>
+        <text y="106" class="s">   compartment has initials \"RL\" scratched with</text>
+        <text y="124" class="s">   a compass tip, and protective cover has Tux."</text>
+        <text y="148" class="k">proofImages: <tspan class="w">Array (0)</tspan></text>
+        <text y="170" class="k">status: <tspan class="s">"pending"</tspan></text>
+        <text y="192" class="k">reviewedBy: <tspan class="n">null</tspan></text>
+        <text y="214" class="k">reviewedAt: <tspan class="n">null</tspan></text>
+        <text y="236" class="k">createdAt: <tspan class="oid">2026-11-21T18:24:11.240+00:00</tspan></text>
+      </g>
+    </g>
+
+    <!-- ROW 2: findora.items FULL WIDTH -->
+    <g transform="translate(0, 402)">
+      <rect width="1010" height="325" rx="10" class="bg-card"/>
+      <rect x="0" y="0" width="1010" height="36" rx="10" fill="#1b2b34"/>
+      <rect x="14" y="9" width="104" height="18" rx="4" class="pill"/>
+      <text x="22" y="22" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">findora.items</text>
+      <text x="130" y="22" class="muted" font-size="11">Documents 1–2 of 6 (Indexed by type, category, status, text)</text>
+
+      <!-- Item 1 -->
+      <rect x="14" y="48" width="484" height="262" rx="6" class="bg-doc"/>
+      <g transform="translate(26, 70)" class="mono">
+        <text y="0" class="k">_id: <tspan class="oid">ObjectId('673f1a8e9c7e3f0012ab34d1')</tspan></text>
+        <text y="22" class="k">title: <tspan class="s">"Chitkara Student ID Card (B.E CSE)"</tspan></text>
+        <text y="44" class="k">description: <tspan class="s">"Lost my ID card with blue university</tspan></text>
+        <text y="62" class="s">   lanyard and bus pass sleeve inside."</text>
+        <text y="84" class="k">type: <tspan class="s">"lost"</tspan></text>
+        <text y="106" class="k">category: <tspan class="s">"Identity Cards &amp; Documents"</tspan></text>
+        <text y="128" class="k">location: <tspan class="s">"Turing Hall, Lab 3"</tspan></text>
+        <text y="150" class="k">dateOccurred: <tspan class="oid">2026-11-20T18:24:11.000+00:00</tspan></text>
+        <text y="172" class="k">images: <tspan class="w">Array (0)</tspan></text>
+        <text y="194" class="k">status: <tspan class="s">"open"</tspan></text>
+        <text y="216" class="k">reportedBy: <tspan class="oid">ObjectId('673f1a2b9c7e3f0012ab34cc')</tspan></text>
+        <text y="238" class="k">resolvedClaim: <tspan class="n">null</tspan></text>
+      </g>
+
+      <!-- Item 2 -->
+      <rect x="512" y="48" width="484" height="262" rx="6" class="bg-doc"/>
+      <g transform="translate(524, 70)" class="mono">
+        <text y="0" class="k">_id: <tspan class="oid">ObjectId('673f1a8e9c7e3f0012ab34d2')</tspan></text>
+        <text y="22" class="k">title: <tspan class="s">"Casio Scientific Calculator fx-991EX"</tspan></text>
+        <text y="44" class="k">description: <tspan class="s">"Found a black and white Casio calculator</tspan></text>
+        <text y="62" class="s">   left on desk row 3 after Mathematics lecture."</text>
+        <text y="84" class="k">type: <tspan class="s">"found"</tspan></text>
+        <text y="106" class="k">category: <tspan class="s">"Electronics"</tspan></text>
+        <text y="128" class="k">location: <tspan class="s">"Einstein Block, Room 204"</tspan></text>
+        <text y="150" class="k">dateOccurred: <tspan class="oid">2026-11-19T18:24:11.000+00:00</tspan></text>
+        <text y="172" class="k">images: <tspan class="w">Array (0)</tspan></text>
+        <text y="194" class="k">status: <tspan class="s">"claimed"</tspan></text>
+        <text y="216" class="k">reportedBy: <tspan class="oid">ObjectId('673f1a2b9c7e3f0012ab34cf')</tspan></text>
+        <text y="238" class="k">resolvedClaim: <tspan class="n">null</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

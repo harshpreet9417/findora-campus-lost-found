@@ -1,0 +1,35 @@
+name: Findora CI Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install backend dependencies
+        run: npm ci
+
+      - name: Lint backend code
+        run: npm run lint
+
+      - name: Verify backend module loading
+        run: node -e "require('./src/server'); console.log('Backend modules loaded OK');"
+
+      - name: Install frontend dependencies and build
+        run: |
+          cd client
+          npm ci
+          npm run build
